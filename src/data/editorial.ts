@@ -39,17 +39,6 @@ export const editorial = {
   },
   tutorials: [
     {
-      id: 'ksc-2026',
-      venue: 'KIISE KSC 2026',
-      title: 'A Practical Guide to Neural Differential Equations',
-      date: 'Dec 23, 2026',
-      detail: 'Scheduled · Tutorial speaker, Pusan National University',
-      links: [
-        { label: 'KSC program', url: 'https://www.kiise.or.kr/conference/main/getContent.do?CC=KSC&CS=2026&content_no=2596&PARENT_ID=011100' },
-        { label: 'Tutorial materials', url: 'https://nde-for-ts.github.io/ksc-2026/' },
-      ],
-    },
-    {
       id: 'cikm-2025',
       venue: 'ACM CIKM 2025',
       title: 'Neural Differential Equations for Continuous-Time Analysis',
