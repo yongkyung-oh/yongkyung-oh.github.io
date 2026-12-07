@@ -7,6 +7,7 @@ import CVEntry from '../components/CVEntry.astro';
 import Paper from '../components/Paper.astro';
 import portrait from '../assets/portrait.jpg';
 import cv from '../data/cv.generated.json';
+import { publications } from '../data/publication-updates';
 import { editorial, recognitionLinks } from '../data/editorial';
 import { featuredProfileLinks, moreProfileLinks, personProfileUrls } from '../data/profile-links';
 import verification from '../data/site-verification.json';
@@ -20,9 +21,9 @@ const funding = new Map(cv.funding.map(entry => [
   entry.id,
   { ...entry, ...editorial.fundingDetails[entry.id as keyof typeof editorial.fundingDetails] },
 ] as const));
-const years = [...new Set(cv.publications.map((paper) => paper.year))].sort((a, b) => b - a);
+const years = [...new Set(publications.map((paper) => paper.year))].sort((a, b) => b - a);
 const latestYear = years[0];
-const recentPapers = cv.publications.filter((paper) => paper.year === latestYear);
+const recentPapers = publications.filter((paper) => paper.year === latestYear);
 const earlierYears = years.slice(1);
 if (identity.major !== editorial.affiliation.expectedOfficialMajor) throw new Error('Invalid affiliation data.');
 // Group recognitions by category.
@@ -138,12 +139,12 @@ const schema = {
             <ol class="publication-list">{recentPapers.map((paper) => <li><Paper paper={paper} /></li>)}</ol>
           </section>
           <details class="cv-disclosure earlier-publications" id="earlier-publications">
-            <summary><span class="disclosure-title">Earlier publications</span><span class="disclosure-count">{cv.publications.length - recentPapers.length} · {earlierYears.at(-1)}–{earlierYears[0]}</span></summary>
+            <summary><span class="disclosure-title">Earlier publications</span><span class="disclosure-count">{publications.length - recentPapers.length} · {earlierYears.at(-1)}–{earlierYears[0]}</span></summary>
             <div class="earlier-content" id="earlier-content">
               <nav class="year-index" aria-label="Earlier publication years">{earlierYears.map((year) => <a href={`#publications-${year}`}>{year}</a>)}</nav>
               {earlierYears.map((year) => <section class="publication-year" id={`publications-${year}`} aria-labelledby={`year-${year}`}>
                 <h3 class="year-heading" id={`year-${year}`}>{year}</h3>
-                <ol class="publication-list">{cv.publications.filter((paper) => paper.year === year).map((paper) => <li><Paper paper={paper} /></li>)}</ol>
+                <ol class="publication-list">{publications.filter((paper) => paper.year === year).map((paper) => <li><Paper paper={paper} /></li>)}</ol>
                 <a href="#earlier-publications" class="back-to-years">Back to earlier years ↑</a>
               </section>)}
             </div>
