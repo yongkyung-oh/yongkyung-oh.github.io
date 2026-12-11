@@ -52,7 +52,7 @@ const recentPatents = latestThree(cv.patents);
 const recentPatentIds = new Set(recentPatents.map(({ id }) => id));
 const remainingPatents = cv.patents.filter(({ id }) => !recentPatentIds.has(id));
 const recognitionSummary = `${remainingRecognition.length} distinctions · ${yearRange(remainingRecognition)}`;
-const patentSummary = `${remainingPatents.length} patents · ${yearRange(remainingPatents)}`;
+const patentSummary = `${remainingPatents.length} · ${yearRange(remainingPatents)}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const schema = {
   '@context': 'https://schema.org', '@type': 'Person', name: identity.name,
@@ -132,7 +132,7 @@ const schema = {
           <ol class="career-list">{cv.education.map((entry) => <CVEntry entry={entry} />)}</ol>
         </CVSection>
         <CVSection id="work" title="Publications">
-          <div class="publication-overview"><a href="#earlier-content">Earlier publications ↓</a></div>
+          <div class="publication-overview"><a href="#earlier-content">Jump to earlier years ↓</a></div>
           <p class="author-key">* Equal contribution · † Corresponding author</p>
           <section class="publication-year" id={`publications-${latestYear}`} aria-labelledby={`year-${latestYear}`}>
             <h3 class="year-heading" id={`year-${latestYear}`}>{latestYear}</h3>
@@ -196,7 +196,7 @@ const schema = {
           <p class="author-key">Co-inventor across all listed filings.</p>
           <ol class="career-list">{recentPatents.map((entry) => <CVEntry entry={entry} />)}</ol>
           <details class="cv-disclosure patents-disclosure">
-            <summary><span class="disclosure-title">More patent filings</span><span class="disclosure-count">{patentSummary}</span></summary>
+            <summary><span class="disclosure-title">More inventions</span><span class="disclosure-count">{patentSummary}</span></summary>
             <ol class="career-list">{remainingPatents.map((entry) => <CVEntry entry={entry} />)}</ol>
           </details>
         </CVSection>

@@ -13,14 +13,15 @@ export const editorial = {
   cv: { url: profileUrl('cv') },
   social: { linkedin: profileUrl('linkedin') },
   description: 'YongKyung Oh, Assistant Professor at Pusan National University.',
-  biography: "Dr. YongKyung Oh is an Assistant Professor in the Data Science Major, School of BioMedical Convergence Engineering, Pusan National University. His research interests span AI for Science, industrial AI and decision-making, evidence-centered AI, and continuous-time modeling. He combines machine learning, scientific knowledge, and simulation to study complex systems, with particular attention to model validity and uncertainty. His work aims to advance scientific discovery and support informed decision-making.\n\n\nHe previously conducted postdoctoral research at the University of California, Los Angeles (UCLA), from 2023 to 2026, and at the Ulsan National Institute of Science and Technology (UNIST). His earlier research experience includes General Motors (GM) and Carnegie Mellon University (CMU). He earned a B.Sc. in Physics, a Master in Technology and Innovation Management, and a Ph.D. in Industrial Engineering, all from UNIST.\n\n\nHis recent work includes a sole-authored ICML 2026 position paper on evidence standards. He received the Wooheon early-career researcher award from the Korean Institute of Industrial Engineers (KIIE). His other distinctions include the ICLR 2024 Spotlight, the CHIL 2025 Best Paper Award, and a nomination for the 2025 UCLA Chancellor’s Award for Postdoctoral Research. His research and training have been supported by the National Research Foundation of Korea, KHIDI, IITP, NVIDIA, and Google.",
-  uclaResearchNote: 'Contributed to clinical and wearable time series research with the UCLA Depression Grand Challenge, September 2023–August 2026.',
+  biography: "Dr. YongKyung Oh is an Assistant Professor in the Data Science Major, School of BioMedical Convergence Engineering, Pusan National University. He develops neural differential equation models for irregular time series.\n\nHe previously conducted postdoctoral research at the University of California, Los Angeles (UCLA), from 2023 to 2026, and at the Ulsan National Institute of Science and Technology (UNIST). His earlier research experience includes General Motors (GM) and Carnegie Mellon University (CMU). He earned a B.Sc. in Physics, a Master in Technology and Innovation Management, and a Ph.D. in Industrial Engineering, all from UNIST.\n\nHis sole-authored ICML 2026 position paper examines what benchmark results can substantiate. He received the Wooheon early-career researcher award from the Korean Institute of Industrial Engineers (KIIE). His work was selected for an ICLR 2024 Spotlight and received the CHIL 2025 Best Paper Award. UCLA nominated him for its 2025 Chancellor’s Award for Postdoctoral Research. His research and training have been supported by the National Research Foundation of Korea, KHIDI, IITP, NVIDIA, and Google.",
+  uclaResearchNote: 'Modeled clinical and wearable time series for the UCLA Depression Grand Challenge.',
   fundingGroups: [
     { title: 'Research grants & fellowships', ids: ['nrf'] },
     { title: 'Computing & research tools', ids: ['openai-academic-researchers', 'kisti-hangang-allocation', 'google-tpu-research-cloud', 'nvidia'] },
     { title: 'Research training', ids: ['khidi', 'iitp'] },
   ],
   fundingDetails: {
+    'openai-academic-researchers': { detail: 'Individual researcher access' },
     'kisti-hangang-allocation': {
       title: 'HANGANG R&D Innovation Program (Exploratory Research)',
       detail: 'Principal Investigator, Pusan National University · In-kind computing support',
@@ -51,9 +52,10 @@ export const editorial = {
     },
   ],
   research: [
-    { id: 'ai-for-science', title: 'AI for Science', description: 'He combines machine learning with scientific knowledge and simulation to discover the mechanisms behind complex systems.' },
-    { id: 'industrial-ai-and-decision-making', title: 'Industrial AI & Decision-Making', description: 'He uses machine learning, optimization, and simulation to support design and operational decisions in manufacturing, logistics, and service systems.' },
-    { id: 'evidence-centered-ai', title: 'Evidence-Centered AI', description: 'He develops principles for judging AI claims by the comparisons, uncertainty analysis, and reproducible evidence that support them.' },
-    { id: 'continuous-time-modeling', title: 'Continuous-Time Modeling', description: 'He models continuous dynamics from irregular observations with neural differential equations and accounts for stability and uncertainty.' },
+    { id: 'ai-for-science', title: 'AI for Science', description: 'He uses machine learning and simulation to test explanations against scientific observations.' },
+    { id: 'industrial-ai-and-decision-making', title: 'Industrial AI & Decision-Making', description: 'Forecasts and optimization help plan maintenance, allocate resources, and respond to disruptions.' },
+    { id: 'continuous-time-modeling', title: 'Continuous-Time Modeling', description: 'Neural differential equations describe how systems evolve between irregular observations.' },
+    { id: 'evidence-centered-ai', title: 'Evidence-Centered Evaluation', description: 'He tests whether reported gains hold across tasks and where average scores hide failures.' },
+    { id: 'structured-reasoning', title: 'Structured Reasoning', description: 'He studies how proofs build on assumptions and how AI models solve problems under constraints.' },
   ],
 };
