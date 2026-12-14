@@ -27,4 +27,18 @@ const tcGnnFlow: Publication = {
   ],
 };
 
-export const publications = [tcGnnFlow, ...cv.publications];
+export const publications: Publication[] = [
+  tcGnnFlow,
+  ...cv.publications.map((publication) => {
+    if (publication.id !== 'stable-sdes') return publication;
+
+    return {
+      ...publication,
+      links: publication.links.map((link) =>
+        link.url === 'https://arxiv.org/abs/2402.14989'
+          ? { ...link, url: 'https://arxiv.org/abs/2402.14989v8' }
+          : link
+      ),
+    };
+  }),
+];
