@@ -96,6 +96,7 @@ h1 { font-size: 3rem; font-size: min(3rem, calc((100cqi - 224px - 2rem) * .18));
 /* Bio and Research interests use the full section column. */
 .bio-copy { font-size: 1.02rem; line-height: 1.75; }
 .bio-copy p, .interest-list li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3; }
+.research-project a { text-decoration: underline; }
 .bio-copy p + p { margin-top: .85rem; }
 #bio { border-top: 0; }
 .cv-section { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: start; gap: 2rem; border-top: 1px solid var(--color-rule); padding-block: 1.7rem; scroll-margin-top: 1rem; }
@@ -155,6 +156,7 @@ h1 { font-size: 3rem; font-size: min(3rem, calc((100cqi - 224px - 2rem) * .18));
 .citation summary:hover { text-decoration: underline; }
 .citation-content { width: 100%; box-sizing: border-box; margin: .2rem 0 .6rem; padding-left: .85rem; border-left: 2px solid var(--color-rule); color: var(--color-muted); font: .925rem/1.75 var(--font-serif); }
 .citation-content > p { max-width: 76ch; overflow-wrap: anywhere; }
+.citation-content a { text-decoration: underline; }
 .author-key { font: .75rem/1.6 var(--font-sans); color: var(--color-muted); margin-bottom: 1.5rem; }
 .all-publications { font: .8125rem/1.7 var(--font-sans); display: inline-flex; align-items: center; min-height: 44px; margin-top: 1rem; text-decoration: underline; text-decoration-color: var(--color-muted); }
 .career-list { list-style: none; padding: 0; margin: 0; }
